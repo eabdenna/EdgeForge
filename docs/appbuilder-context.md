@@ -6,13 +6,13 @@
 > new Workspace/Item example. Complete originals remain at private source
 > `8a94e5697c2ccd02f917ee7f94385f02d6a22398`; this is not fresh acceptance.
 
-> **Living document.** Updated 2026-05-18. This is the current-state context
-> for the EdgeForge suite baseline. Agents should read this before relying on
-> older handoff or checklist docs.
->
-> **See also → [`suite-architecture.md`](suite-architecture.md)** is the
-> front-door "START HERE" orientation (suite map, structure, routing table).
-> This doc carries the deeper current-state detail.
+> **Historical development snapshot.** The opening status and planning sections
+> describe the May 18, 2026 v3.0.0-era baseline in the private development
+> repositories: Engine `origin/main` through PR #160, Studio `origin/main`
+> through PR #159 (`v3.0.0`), and Knowledge Server `main` through PR #28
+> (`v1.0.0`). Branch names, status statements, and later dated notes retain their
+> historical scope. For current guidance, use the
+> [Suite architecture](suite-architecture.md) and [release status](../README.md#suite-status).
 
 ## Current State
 

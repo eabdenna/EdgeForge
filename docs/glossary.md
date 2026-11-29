@@ -7,8 +7,8 @@
 > alphabetical.
 >
 > **See also:** [`suite-architecture.md`](suite-architecture.md) (START HERE
-> orientation) · [`appbuilder-context.md`](appbuilder-context.md) (current-state
-> detail) · [Decision Records (ADRs)](decisions/README.md) (the *why* behind the
+> orientation) · [`appbuilder-context.md`](appbuilder-context.md) (historical
+> development context) · [Decision Records (ADRs)](decisions/README.md) (the *why* behind the
 > core terms below).
 
 ---

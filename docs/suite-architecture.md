@@ -1,21 +1,16 @@
 # EdgeForge Suite Architecture — START HERE
 
-> **What this is:** the single front-door for anyone — a new human dev or an AI
-> agent (Claude / Devin / Copilot / Codex) — landing in this repo cold. Read this
-> first to understand the suite, find the right repo/dir for your task, and start
-> working without tribal knowledge.
->
-> **Last updated:** 2026-06-08. This is the canonical orientation doc; the
-> per-tool agent files are thin pointers to it.
->
-> **You are in:** the **Engine** repo (product = **EdgeForge**; Python
-> module/CLI = `appbuilder`). The other four repos are separate — described here
-> by role.
->
-> **See also:** [`docs/appbuilder-context.md`](appbuilder-context.md) (current
-> suite state) and [`docs/repo-blueprint.md`](repo-blueprint.md) (deeper
-> foundational architecture) go deeper than this front-door. Authoritative rules
-> and invariants live in [`CONTRIBUTING.md`](../CONTRIBUTING.md).
+You are in the **Engine** repository (product **EdgeForge**, Python module and CLI
+`appbuilder`). Use this map to choose a starting point for yourself or your AI agent.
+
+- **Try the supplied Engine example.** The [Workspace/Item quickstart](quickstart.md)
+  uses only the Engine `v5.0.0` checkout.
+- **Author in Studio.** The [Account walkthrough](https://github.com/edgeforge-suite/EdgeForgeStudio/blob/main/docs/newcomer-journey.md)
+  uses Studio and Engine at `v5.0.0` with Knowledge Assist off.
+- **Propose a contribution.** Follow the owning repository's rules for
+  [Engine](../CONTRIBUTING.md),
+  [Studio](https://github.com/edgeforge-suite/EdgeForgeStudio/blob/main/CONTRIBUTING.md), or
+  [Knowledge Server](https://github.com/edgeforge-suite/EdgeForgeKnowledgeServer/blob/main/CONTRIBUTING.md).
 
 ---
 
@@ -32,14 +27,10 @@ explicit, reviewed, and traceable.
 ## 2. The suite map (3 core repos + optional tooling + generated apps)
 
 ```
-                 suggests (deterministic; no LLM integration exists)
-   KS / KA  ───────────────────────────────┐
-                                            ▼
-   Studio  ──authors──►  manifest  ──►  Engine (appbuilder)  ──generates──►  Generated app
-  (review UX)         (app-definition)     [THIS REPO]                    (standalone Spring Boot)
-        │                                  owns the manifest contract:             │
-        └─ conforms to the Engine's ─────► appbuilder/schema/                      ▼
-           authoritative schema            manifest-v2.schema.json   (optional) TestBench ──exercises──┘
+Knowledge Server (optional)
+       │ evidence and suggestions through Knowledge Assist
+       ▼
+    Studio ──authors──► manifest ──► Engine ──generates──► standalone Spring Boot app
 ```
 
 The **Engine owns the manifest contract** — `appbuilder/schema/manifest-v2.schema.json`
@@ -47,14 +38,13 @@ is the authoritative runtime validator. Studio (and any other upstream producer)
 **conforms to** that schema; the Engine does not depend on them. (See
 [`docs/upstream-integration-boundary.md`](upstream-integration-boundary.md).)
 
-**Core suite** — the author → generate flow an adopting organization imports:
+**Released products** in the v5.0.0 Suite:
 
-| Component | Repo? | One-line role |
+| Component | Repository | Role |
 |---|---|---|
-| **Engine** (`appbuilder`) | **this repo (core)** | Deterministically generates the standalone app from a reviewed manifest. Owns the generation contract. |
-| **Studio** | separate (core) | Authoring/review UX: produces the app-definition manifest a human has reviewed; conforms to the Engine's manifest schema. |
-| **Knowledge Server / Assist (KS/KA)** | separate (core) | Deterministic, evidence-backed **suggestions** during authoring. **No LLM or provider integration exists in the suite today**; KS-B5 gates any future provider layer. |
-| **Generated apps** | output | Standalone Spring Boot apps the Engine emits. **No runtime dependency** on any suite component. |
+| **Engine** (`appbuilder`) | [EdgeForge](https://github.com/edgeforge-suite/EdgeForge) | Generates a standalone app from a reviewed manifest. Owns the manifest and generation contracts. |
+| **Studio** | [EdgeForgeStudio](https://github.com/edgeforge-suite/EdgeForgeStudio) | Authors and reviews the manifest, then invokes Engine for generation. |
+| **Knowledge Server** (KS) | [EdgeForgeKnowledgeServer](https://github.com/edgeforge-suite/EdgeForgeKnowledgeServer) | Optional local stdio process that supplies deterministic evidence and suggestions. Knowledge Assist is the opt-in Studio feature that uses it. |
 
 **Optional / not required to import** — the Engine has no dependency on either:
 
@@ -63,14 +53,8 @@ is the authoritative runtime validator. Studio (and any other upstream producer)
 | **TestBench** | separate (optional) | A local runtime/scenario proof harness (e.g. Kafka-router testing). The Engine validates via its own [`appbuilder/harness/`](../appbuilder/harness/) plus the generated apps' own tests, so an adopting organization with its own test infrastructure need not import it. |
 | **shared-specs** | external (optional) | A design-time contract document. The Engine owns the authoritative schema (`appbuilder/schema/manifest-v2.schema.json`); producers conform to it (see [`docs/upstream-integration-boundary.md`](upstream-integration-boundary.md)). Not required to import. |
 
-> **This core/optional split is the canonical reference for the suite.** The
-> three core repos (Engine, Studio, KS/KA) carry the author → generate flow;
-> TestBench and shared-specs are real but **optional** — an adopting
-> organization need not import them.
-
-**Flow in one line:** KS/KA suggests → a human reviews in Studio → Studio exports
-a manifest → **Engine generates deterministically** → *(optionally)* TestBench
-proves it runs.
+Generated apps are standalone Spring Boot projects emitted by Engine. Build and
+run them from their output directories with no Suite runtime dependency.
 
 ## 3. Core architecture theses
 
@@ -135,7 +119,8 @@ proves it runs.
 > **One-liners:** the root `Makefile` wraps routine tasks — `make test`,
 > `make generate-sample`, `make mcp` (run `make help` to list them).
 
-Set up for current release preparation (Python 3.11, constrained dependencies):
+Set up from the Engine checkout root selected in the quickstart (Python 3.11,
+constrained dependencies):
 
 ```bash
 python3.11 -m venv --copies .venv
@@ -234,7 +219,8 @@ Summarized here; [`CONTRIBUTING.md`](../CONTRIBUTING.md) is the source of truth.
   the suite-level master tracker for import-readiness and handoff.
 - [`docs/edge-contract-expansion-roadmap.md`](edge-contract-expansion-roadmap.md)
   — the strategic roadmap for upstream/downstream edge-contract preservation.
-- [`docs/appbuilder-context.md`](appbuilder-context.md) — current suite state.
+- [`docs/appbuilder-context.md`](appbuilder-context.md) — historical development
+  snapshot and later dated notes.
 - [`docs/repo-blueprint.md`](repo-blueprint.md) — foundational architecture and
   module detail.
 - [`CONTRIBUTING.md`](../CONTRIBUTING.md) — authoritative rules and invariants

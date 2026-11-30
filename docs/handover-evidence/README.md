@@ -1,5 +1,12 @@
 # Handover Evidence — Start here if you're evaluating the import
 
+For v5.0.0, the [November 14 execution record](https://github.com/edgeforge-suite/EdgeForge/blob/e33869e6ba595e280a4631dbf11e451fb33fe2a6/docs/handover-evidence/v5-dependency-acceptance-2026-11-14.md)
+describes what ran and which evidence was reused. The
+[published Engine v5.0.0 Release](https://github.com/edgeforge-suite/EdgeForge/releases/tag/v5.0.0)
+records the later review and publication outcome. See the
+[current security policy](https://github.com/edgeforge-suite/EdgeForge/blob/main/SECURITY.md)
+for today's reporting routes.
+
 > **Import-gate G10 — the front-door for a compliance / security reviewer.** This
 > is the **one place** to land when you're deciding whether to import EdgeForge.
 > Each import-review concern below is mapped to a **linked, authoritative
@@ -12,7 +19,7 @@
 > "done." The consolidated open / adopter-decides / post-import list is
 > [below](#open--adopter-decides--post-import-nothing-hidden).
 >
-> **Last updated:** 2026-11-02 for the bounded joserfc reference-lock correction; the Python 3.11 floor, October 20 image assessment and decision packet remain unchanged. Master tracker:
+> **Status snapshot:** 2026-11-02 for the bounded joserfc reference-lock correction; the Python 3.11 floor, October 20 image assessment and decision packet remain unchanged. Master tracker:
 > [`enterprise-readiness-roadmap.md`](../enterprise-readiness-roadmap.md).
 > Orientation: [`suite-architecture.md`](../suite-architecture.md). Run it:
 > [`quickstart.md`](../quickstart.md).
@@ -43,6 +50,9 @@ implementation service or transfer of project development.
 
 ## Concern → evidence
 
+The status column records the **November 2, 2026 snapshot**, including items
+that were pending on that date.
+
 | Import-review concern | Evidence (authoritative — click through) | Honest status |
 |---|---|---|
 | **Generated Docker build/runtime assessment** | [Assessment contract](generated-image-assessment.md) · [Noble correction and current findings](generated-images/2026-10-20-noble/README.md) · [Current storage/verification](generated-images/2026-10-20-noble-storage.md) · [Historical October 17 record](generated-images/2026-10-17/README.md) | Reviewed index pins and scoped plugin corrections; 30 cases/60 stages on `linux/amd64`, Java 17/21, three actual production startups and separate compatibility/default/native proof. Historical identities and OPEN residuals remain explicit. No risk acceptance or M2/release clearance. |
@@ -64,6 +74,9 @@ Every caveat from the underlying docs, carried forward verbatim-in-spirit and
 legend — `[now-ours]` (EdgeForge, now) · `[adopter-decides]` (external gate the
 adopter's legal/security owns — *visible and required, not optional*) ·
 `[post-import]` (deferred to the in-house pipeline) · `[design-now / wire-later]`.
+
+This table records the **November 2, 2026 snapshot**. Use the links at the top
+for current release and reporting information.
 
 | Open item | Tag | Where it's authoritative |
 |---|---|---|

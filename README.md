@@ -2,7 +2,12 @@
 
 Product: EdgeForge. Python module/CLI: `appbuilder`.
 
-EdgeForge is a Python-based contract-preserving modernization engine. It translates reviewed manifest packages into generated Spring Boot applications while keeping upstream and downstream integration contracts stable.
+[Engine](https://github.com/edgeforge-suite/EdgeForge/releases/tag/v5.0.0) generates
+applications from reviewed manifests while preserving upstream and downstream
+contracts. [Studio](https://github.com/edgeforge-suite/EdgeForgeStudio/releases/tag/v5.0.0)
+supports authoring and review. [Knowledge Server](https://github.com/edgeforge-suite/EdgeForgeKnowledgeServer/releases/tag/v5.0.0)
+provides optional local evidence and suggestions. The generated Spring Boot app
+runs standalone.
 
 ## Quickstart
 
@@ -13,13 +18,6 @@ EdgeForge is a Python-based contract-preserving modernization engine. It transla
 - **Propose a contribution** in the repository that owns the change. Use the
   [Suite architecture and repository map](docs/suite-architecture.md) to choose,
   then follow that repository's `CONTRIBUTING.md`.
-
-The v5.0.0 products are [Engine](https://github.com/edgeforge-suite/EdgeForge/releases/tag/v5.0.0)
-for generation, [Studio](https://github.com/edgeforge-suite/EdgeForgeStudio/releases/tag/v5.0.0)
-for authoring and review, and [Knowledge Server](https://github.com/edgeforge-suite/EdgeForgeKnowledgeServer/releases/tag/v5.0.0)
-for optional local evidence and suggestions. TestBench is optional testing
-tooling and shared-specs is a design-time reference. Generated Spring Boot apps
-are standalone outputs.
 
 ## Project intent and community
 

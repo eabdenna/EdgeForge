@@ -46,12 +46,8 @@ is the authoritative runtime validator. Studio (and any other upstream producer)
 | **Studio** | [EdgeForgeStudio](https://github.com/edgeforge-suite/EdgeForgeStudio) | Authors and reviews the manifest, then invokes Engine for generation. |
 | **Knowledge Server** (KS) | [EdgeForgeKnowledgeServer](https://github.com/edgeforge-suite/EdgeForgeKnowledgeServer) | Optional local stdio process that supplies deterministic evidence and suggestions. Knowledge Assist is the opt-in Studio feature that uses it. |
 
-**Optional / not required to import** — the Engine has no dependency on either:
-
-| Component | Repo? | Why optional |
-|---|---|---|
-| **TestBench** | separate (optional) | A local runtime/scenario proof harness (e.g. Kafka-router testing). The Engine validates via its own [`appbuilder/harness/`](../appbuilder/harness/) plus the generated apps' own tests, so an adopting organization with its own test infrastructure need not import it. |
-| **shared-specs** | external (optional) | A design-time contract document. The Engine owns the authoritative schema (`appbuilder/schema/manifest-v2.schema.json`); producers conform to it (see [`docs/upstream-integration-boundary.md`](upstream-integration-boundary.md)). Not required to import. |
+Older records may refer to TestBench for runtime scenario evidence and to
+shared-specs as a design-time reference. Both are optional.
 
 Generated apps are standalone Spring Boot projects emitted by Engine. Build and
 run them from their output directories with no Suite runtime dependency.
@@ -159,15 +155,16 @@ for the full local-run and MCP-client config detail.)
 |---|---|
 | Add/extend an **edge-contract family** (file, XML/XSD, SOAP/WSDL, …) | Design first: [`docs/edge-contract-expansion-roadmap.md`](edge-contract-expansion-roadmap.md) + [`docs/edgecontracts/`](edgecontracts/README.md). Then code: `appbuilder/contracts/` (parse/validate) + `appbuilder/generation/` (emit). |
 | Change how the **app is generated** | `appbuilder/generation/` |
-| Change the **canonical model / manifest** | `appbuilder/metadata/` + `appbuilder/schema/` (+ [`docs/manifest-schema.md`](manifest-schema.md)) |
+| Change the **canonical model** | `appbuilder/metadata/` |
 | Add/adjust a **target profile** | `appbuilder/target_profiles/catalog.py` |
 | Change **validation / quality gates** | `appbuilder/harness/` |
 | Change **mapping** or **rules** ingestion | `appbuilder/mapping/` · `appbuilder/rules/` |
 | Touch the **local MCP server** | `appbuilder/mcp/` + `appbuilder/mcp_server.py` (bounded surface — design revision required to expand) |
-| Change **authoring / review UX** | **Studio** (separate repo) |
-| Change **suggestions / indexing** | **KS / KA** (separate repo) |
-| Change **runtime / scenario proof** | **TestBench** (separate repo) |
-| Change the **manifest / contract schema** | `appbuilder/schema/manifest-v2.schema.json` (the Engine owns it; producers conform) |
+| Change **authoring / review UX** | [Studio](https://github.com/edgeforge-suite/EdgeForgeStudio) |
+| Change the **Knowledge Assist user experience** | [Studio](https://github.com/edgeforge-suite/EdgeForgeStudio) |
+| Change **indexing or retrieval** | [Knowledge Server](https://github.com/edgeforge-suite/EdgeForgeKnowledgeServer) |
+| Change **runtime / scenario checks** | [Engine smoke scripts](https://github.com/edgeforge-suite/EdgeForge/tree/main/scripts/smoke) for generated-app compile, regeneration, and runtime checks, plus L5 orchestration. [Engine tests](https://github.com/edgeforge-suite/EdgeForge/tree/main/tests) for pytest unit and integration coverage and contract fixtures. |
+| Change the **manifest / contract schema** | Engine owns [`appbuilder/schema/manifest-v2.schema.json`](../appbuilder/schema/manifest-v2.schema.json). |
 | Understand the **handoff/enterprise-readiness plan** | [`docs/enterprise-readiness-roadmap.md`](enterprise-readiness-roadmap.md) (master tracker) |
 | Answer an **import / compliance question** (license, secrets, telemetry, standalone, portability) | [`docs/compliance-and-portability.md`](compliance-and-portability.md) |
 | Understand the **trust boundaries / attack surface** (security architect's view) | [`docs/security-boundary-map.md`](security-boundary-map.md) |

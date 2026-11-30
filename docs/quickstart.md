@@ -1,13 +1,20 @@
 # EdgeForge Quickstart
 
 Generate and locally run the independently authored [Workspace/Item example](../examples/input-projects/workspace-items/README.md).
-Revised 2026-11-01. The original June 8 walkthrough used a different, privately
-retained external application; its dated results do not validate this example.
-See [publication preparation](public-content-preparation.md) for current proof.
+The example teaches two related records. Create a **Workspace**, then use its
+returned ID to create an **Item**. Every item must belong to an existing workspace.
 
 ## 1. Prerequisites
 
-Use Python 3.11+, JDK 17 and Maven 3.9+. The example targets Java 17/H2.
+Use Git, Make, Python 3.11, JDK 17 and Maven 3.9+. The example targets Java 17/H2.
+Clone the released Engine source and run the setup and generation commands from
+the root of that checkout:
+
+```bash
+git clone --branch v5.0.0 --depth 1 https://github.com/edgeforge-suite/EdgeForge.git
+cd EdgeForge
+```
+
 The constrained setup below downloads Python packages; Maven may download from Central. An
 offline build requires an already populated compatible cache. Do not call a
 package-only or skipped-test build executed-test proof.
@@ -88,6 +95,12 @@ Explicit rules carry the sample's bounds/defaults and relationship. This is not
 a claim that every OpenAPI schema constraint is enforced.
 
 Stop the JVM with Ctrl+C when finished; the sample data is disposable/in-memory.
+
+## Sample provenance
+
+Revised 2026-11-01. The original June 8 walkthrough used a different, privately
+retained external application; its dated results do not validate this example.
+See [publication preparation](public-content-preparation.md) for Workspace/Item evidence.
 
 ## Deployment Boundary
 

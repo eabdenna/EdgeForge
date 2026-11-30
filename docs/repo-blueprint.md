@@ -1,6 +1,6 @@
 # EdgeForge Repo Blueprint
 
-> **Reference document.** Describes EdgeForge's foundational architecture and module structure. For current state, see `docs/appbuilder-context.md`. For current execution priorities, see `docs/enterprise-readiness-roadmap.md` and `docs/tracker/README.md`; `docs/current-implementation-sequence.md` is retained as history.
+> **Reference document.** Describes EdgeForge's foundational architecture and module structure. For the current baseline, see [Suite status](../README.md#suite-status). For current execution priorities, see `docs/enterprise-readiness-roadmap.md` and `docs/tracker/README.md`; `docs/current-implementation-sequence.md` is retained as history.
 >
 > **See also → [`suite-architecture.md`](suite-architecture.md)** is the front-door "START HERE" orientation (suite map, repo structure, routing table). This doc carries the deeper foundational architecture and module detail.
 

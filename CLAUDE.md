@@ -6,6 +6,8 @@ while preserving upstream and downstream edge contracts.
 
 ## Start here
 
+- **Using or evaluating?** Follow the [Engine quickstart](docs/quickstart.md)
+  to run the Workspace/Item example.
 - **Authoritative rules — read before changing anything:**
   [`CONTRIBUTING.md`](CONTRIBUTING.md)
 - **Orientation + "Where do I go for X?":**

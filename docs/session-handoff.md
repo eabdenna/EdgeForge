@@ -7,9 +7,9 @@
 > `8a94e5697c2ccd02f917ee7f94385f02d6a22398`; this is not fresh acceptance.
 
 > **SUPERSEDED — April 14, 2026 snapshot.** Preserved as a historical
-> implementation record. Current baseline context lives in
-> [../README.md](../README.md) and
-> [docs/appbuilder-context.md](appbuilder-context.md).
+> implementation record. See [Suite status](../README.md#suite-status) for the
+> current baseline and [Appbuilder context](appbuilder-context.md) for the later
+> historical development snapshot.
 
 **Last updated:** 2026-04-14
 

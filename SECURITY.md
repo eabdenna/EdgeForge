@@ -2,16 +2,14 @@
 
 ## Private vulnerability reporting
 
-Use this repository's GitHub
+Use this repository's private GitHub
 [Report a vulnerability](https://github.com/edgeforge-suite/EdgeForge/security/advisories/new)
-form **when available**, or the designated email **security@edgeforgesuite.com**.
+form (sign-in required). You can also email
+[security@edgeforgesuite.com](mailto:security@edgeforgesuite.com).
 If neither private route is available, request a private maintainer channel
 without including vulnerability details in a public issue or pull request.
 Share reproduction details and sensitive material only through an available
 private route; never disclose an undisclosed vulnerability in a public issue/PR.
-Route selection alone does not establish delivery or replies. The
-[source-release policy](docs/v5-release-readiness.md) requires email receipt/reply
-checks before public exposure and PVR enablement and verification at public cutover.
 
 Accountable maintainer: Santosh Hommaradi, responsible for private triage and
 coordinated disclosure. No response-time SLA or guaranteed fix is promised.

@@ -12,7 +12,6 @@ Product: EdgeForge. Python module/CLI: `appbuilder`.
 Read these files before making meaningful changes:
 
 - `docs/suite-architecture.md` — suite orientation and the routing table
-- `docs/appbuilder-context.md`
 - `docs/repo-blueprint.md`
 
 ## Project Purpose
@@ -35,11 +34,10 @@ The builder should:
 - keep external adapters separate from core business logic
 - keep Engine output deterministic — the same manifest produces the same generated app; no generic AI inference, no silent auto-apply, and no name inference; every `active`/explicit mapping must generate a supported artifact or fail fast with a clear message
 - keep edge contracts in their arrays — declare upstream/downstream edge contracts under `upstream_interfaces[]` / `downstream_interfaces[]` only; never add parallel `*_contracts[]` arrays, and never route file/XML/SOAP edge contracts through `data_handoffs[]` (that stays table/datastore-handoff oriented)
-- evolve the manifest additively only — V2-E makes Engine single-dialect
-  `schema_version: "2.0"`; add concepts as optional, backward-compatible extensions within that
-  active dialect. The maintainer-approved V2-E/V2-S/V2-X cut is the sole exception to preserving
-  the prior `1.0` dialect, and the coordinated cut remains incomplete until V2-S and both V2-X
-  proofs pass
+- evolve the manifest additively only. Engine accepts the single
+  `schema_version: "2.0"` dialect, and Studio exports it. Add concepts as
+  optional, backward-compatible extensions within that dialect. The coordinated
+  cut is complete; see the [V2-X results](docs/test-results/manifest-v2-cut-v2-x-2026-08-16.md).
 
 ## Repository Workflow Rules
 

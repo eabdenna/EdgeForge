@@ -2,9 +2,10 @@
 
 > **Product:** EdgeForge. **Python module/CLI:** `appbuilder`.
 >
-> **Suite baseline:** `v4.1.0` — June 2026: feature-flagged regen-preview UX
-> increment on the `v4.0.0` enterprise-readiness baseline. Suite pin: engine
-> `v4.1.0` `8f758f4` / studio `v4.1.0` `6537a75` / ks `v4.0.0` `11aed44`.
+> **Released Suite baseline:** `v5.0.0` for
+> [Engine](https://github.com/edgeforge-suite/EdgeForge/releases/tag/v5.0.0),
+> [Studio](https://github.com/edgeforge-suite/EdgeForgeStudio/releases/tag/v5.0.0), and
+> [Knowledge Server](https://github.com/edgeforge-suite/EdgeForgeKnowledgeServer/releases/tag/v5.0.0).
 
 This is the navigation index for the Engine repo docs. Prefer the links below
 over older planning notes; archived documents are preserved under
@@ -12,14 +13,13 @@ over older planning notes; archived documents are preserved under
 
 ## Start Here
 
-- [Suite Architecture — START HERE](suite-architecture.md) — front-door
-  orientation for humans and agents: suite map, repo structure, routing table,
-  and invariants.
-- [Root README](../README.md) — high-level baseline, quickstart, working rules,
-  and tag information.
-- [Contributing](../CONTRIBUTING.md) — authoritative workflow and review rules.
-- [Quickstart](quickstart.md) — clone, set up, generate, build, and run the
-  representative app.
+- **Try Engine:** the [quickstart](quickstart.md) uses a single Engine checkout
+  to generate, build, and run the supplied Workspace/Item example.
+- **Author in Studio:** the [Account walkthrough](https://github.com/edgeforge-suite/EdgeForgeStudio/blob/main/docs/newcomer-journey.md)
+  uses Studio and Engine with Knowledge Assist off.
+- **Propose a contribution:** use the [Suite architecture](suite-architecture.md)
+  to find the owning repository and its contribution rules. [Engine Contributing](../CONTRIBUTING.md)
+  is authoritative for changes here.
 - [Glossary](glossary.md) — shared suite vocabulary.
 
 ## Current Baseline
@@ -36,8 +36,8 @@ over older planning notes; archived documents are preserved under
   canonical roadmap and backlog sources.
 - [Implementation Sequence History](current-implementation-sequence.md) —
   historical phase sequence and parked-work provenance; not the current plan.
-- [Appbuilder Context](appbuilder-context.md) — compact agent context for the
-  current suite baseline.
+- [Appbuilder Context](appbuilder-context.md) — historical development snapshot
+  with later dated notes.
 - [Historical Suite Baseline (v4.1.0)](suite-baseline.json) — preserved cross-repo
   baseline metadata, including its then-current license status; not current v5
   release policy.
@@ -72,9 +72,11 @@ over older planning notes; archived documents are preserved under
 - [Generated-App Operations Note](generated-app-standards/generated-app-operations-note.md)
   — deployment guidance for generated-app file/XML directories, secrets, and
   gateway/TLS posture.
-- [Experimental Boot 4.1 Preview](generated-app-standards/boot41-jobless-preview.md)
-  — opt-in fresh CRUD/SOAP, JDBC Batch and passthrough scope; unchanged Boot 3
-  defaults, proof commands and no Batch 5 history migration.
+- [Spring Boot 4.1.1 Fresh Application Defaults](generated-app-standards/boot41-jobless-preview.md)
+  — the three [named profiles](../README.md#named-target-profiles) use Boot 4.1.1
+  for fresh CRUD/REST, bounded SOAP, passthrough, supported JDBC Batch/M5a, and
+  Kafka/router apps. See the guide for proof scope, exclusions, and the
+  fresh-output and fresh-database requirements for pre-v5 projects.
 - [Regenerate / Maintain Model](regenerate-maintain-model-design.md) and
   [Suite Regenerate / Maintain Contract](regenerate-maintain-suite-design.md) —
   ownership, baseline, Change Plan, and apply model.

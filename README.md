@@ -4,10 +4,22 @@ Product: EdgeForge. Python module/CLI: `appbuilder`.
 
 EdgeForge is a Python-based contract-preserving modernization engine. It translates reviewed manifest packages into generated Spring Boot applications while keeping upstream and downstream integration contracts stable.
 
-> **Start here / architecture:** new to the suite (human or AI agent)? Read
-> [`docs/suite-architecture.md`](docs/suite-architecture.md) — the front-door
-> map of the 5 repos, core theses, this repo's structure, and where to go for a
-> given task. The canonical docs index is [`docs/README.md`](docs/README.md).
+## Quickstart
+
+- **Try the supplied example** with the [Engine quickstart](docs/quickstart.md).
+  The Workspace/Item walkthrough uses only the Engine `v5.0.0` checkout.
+- **Author a project in Studio** with the [Account walkthrough](https://github.com/edgeforge-suite/EdgeForgeStudio/blob/main/docs/newcomer-journey.md).
+  It uses adjacent Studio and Engine `v5.0.0` checkouts with Knowledge Assist off.
+- **Propose a contribution** in the repository that owns the change. Use the
+  [Suite architecture and repository map](docs/suite-architecture.md) to choose,
+  then follow that repository's `CONTRIBUTING.md`.
+
+The v5.0.0 products are [Engine](https://github.com/edgeforge-suite/EdgeForge/releases/tag/v5.0.0)
+for generation, [Studio](https://github.com/edgeforge-suite/EdgeForgeStudio/releases/tag/v5.0.0)
+for authoring and review, and [Knowledge Server](https://github.com/edgeforge-suite/EdgeForgeKnowledgeServer/releases/tag/v5.0.0)
+for optional local evidence and suggestions. TestBench is optional testing
+tooling and shared-specs is a design-time reference. Generated Spring Boot apps
+are standalone outputs.
 
 ## Project intent and community
 
@@ -27,11 +39,6 @@ Start with the [documentation](docs/README.md). Use
 questions, bugs and suggestions with repository access. See [CONTRIBUTING](CONTRIBUTING.md) for
 contributions and [SECURITY](SECURITY.md) for private vulnerability reporting.
 Share only synthetic examples and redacted diagnostics.
-
-## Quickstart
-
-The 10-minute golden path — clone → set up → generate the sample app → build,
-run, and exercise its test console — is [`docs/quickstart.md`](docs/quickstart.md).
 
 ## Import & handover readiness
 

@@ -1,20 +1,22 @@
 # EdgeForge
 
-Product: EdgeForge. Python module/CLI: `appbuilder`.
+When you replace an application, the systems around it still expect the same
+APIs, files or messages. EdgeForge Engine takes one reviewed application
+definition and generates a standalone Spring Boot project for the supported
+contracts. Generation uses defined rules without an LLM. You can run the Engine
+directly with the `appbuilder` CLI or review the definition in Studio first.
 
-[Engine](https://github.com/edgeforge-suite/EdgeForge/releases/tag/v5.0.0) generates
-applications from reviewed manifests while preserving upstream and downstream
-contracts. [Studio](https://github.com/edgeforge-suite/EdgeForgeStudio/releases/tag/v5.0.0)
-supports authoring and review. [Knowledge Server](https://github.com/edgeforge-suite/EdgeForgeKnowledgeServer/releases/tag/v5.0.0)
-provides optional local evidence and suggestions. The generated Spring Boot app
-runs standalone.
+Your team adds the business logic and access rules, deploys behind an authenticated
+gateway, and owns migration, cutover and production acceptance.
+[Explore EdgeForge Suite](https://edgeforgesuite.com/) for the supported app types and deployment limits.
 
 ## Quickstart
 
 - **Try the supplied example** with the [Engine quickstart](docs/quickstart.md).
   The Workspace/Item walkthrough uses only the Engine `v5.0.0` checkout.
-- **Author a project in Studio** with the [Account walkthrough](https://github.com/edgeforge-suite/EdgeForgeStudio/blob/main/docs/newcomer-journey.md).
-  It uses adjacent Studio and Engine `v5.0.0` checkouts with Knowledge Assist off.
+- **Inspect and run the Account sample** with the [illustrated Studio Guide](https://edgeforgesuite.com/guide/).
+  Use adjacent Studio and Engine `v5.0.0` checkouts. The [Markdown walkthrough](https://github.com/edgeforge-suite/EdgeForgeStudio/blob/main/docs/newcomer-journey.md)
+  also shows how a developer-owned change survives regeneration.
 - **Propose a contribution** in the repository that owns the change. Use the
   [Suite architecture and repository map](docs/suite-architecture.md) to choose,
   then follow that repository's `CONTRIBUTING.md`.
@@ -58,30 +60,19 @@ Key entry points behind that index: the
 
 ## Suite status
 
-The accepted **v5.0.0 successor selection**, its execution and justified reuse
-are recorded in the [November 14 results](docs/handover-evidence/v5-dependency-acceptance-2026-11-14.md).
-Later independent approval is recorded separately. The
-[November 10 results](docs/handover-evidence/v5-acceptance-2026-11-10.md) remain
-the preceding selection's dated record.
-The [release policy](docs/v5-release-readiness.md) selects source repositories
-and tags under Apache-2.0, not official binaries/images or production certification.
-Tag creation, public exposure and Release publication each require maintainer
-authorization; reporting-route checks are part of public cutover. This repository is
-[edgeforge-suite/EdgeForge](https://github.com/edgeforge-suite/EdgeForge).
-The historical baseline below is not the v5 selection. Docker recipes support
-self-managed builds, not official published images or a maintainer-operated service.
+The [Engine](https://github.com/edgeforge-suite/EdgeForge/releases/tag/v5.0.0), [Studio](https://github.com/edgeforge-suite/EdgeForgeStudio/releases/tag/v5.0.0) and
+[Knowledge Server](https://github.com/edgeforge-suite/EdgeForgeKnowledgeServer/releases/tag/v5.0.0) v5.0.0 Releases were published on
+23 November 2026 (US Central) as Apache-2.0 source with self-managed builds.
+The [November 14 execution record](docs/handover-evidence/v5-dependency-acceptance-2026-11-14.md)
+describes the checks and reused evidence. The Releases record the later review and
+tagged revisions. The [release policy](docs/v5-release-readiness.md) describes the distribution scope.
 
 EdgeForge claims no ownership of your generated applications; Apache-2.0 covers EdgeForge itself, while third-party components and any incorporated licensed material retain their applicable terms.
 
 References to pre-v5 commits, pull requests, issues and workflow runs point to the private development archive and may be inaccessible to public readers.
 
 See [NOTICE](NOTICE), [third-party attribution](docs/third-party-attribution.md)
-and [SECURITY](SECURITY.md). The candidate descriptor embedded in release source
-or a tag may predate final selection. The
-[successor results](docs/handover-evidence/v5-dependency-acceptance-2026-11-14.md)
-identify the accepted Engine/Studio/KS revisions, execution and limitations; any v5.0.0
-Release must name that selection and its candidate/results records. An embedded
-historical descriptor does not supersede the accepted v5 pairing.
+and [SECURITY](SECURITY.md). For the accepted versions, use the release links above.
 The [three documented import exclusions](docs/v5-release-readiness.md#public-import-exclusions-and-historical-replay)
 retain their originals privately. Public readers cannot fully replay that
 historical Maven/vendor assessment from the public repository alone; normal
@@ -109,12 +100,8 @@ import-gate lane remains **partial**: G2, G3, G4, G7, G8, and G10 are delivered,
 still requires example classification and active-reference cleanup. PR #291's canonical-fixture
 shape guard is intentionally bounded and is not a repository-wide semantic-neutrality scan.
 Adopter-decided and post-import work also remains — IdP wiring and any future
-optional-AI production gate. Maintainer publication authorization (G1) is separately
-required for public exposure, as described below and tracked in the
-[enterprise-readiness roadmap](docs/enterprise-readiness-roadmap.md). This summary
-is intentionally high-level so it stays current; the authoritative, living detail
-lives in the sources below (follow them rather than a PR-by-PR list here, which
-would re-stale).
+optional-AI production gate. The [roadmap](docs/enterprise-readiness-roadmap.md)
+tracks work beyond that historical baseline.
 
 **Where the living detail is:**
 
@@ -145,8 +132,6 @@ AI capability to enable.
 - **Engine G5 reference hygiene** — classify the retained examples and clean active references;
   PR #291 proves the exact canonical CI fixture shape only, not repository-wide semantic neutrality.
 
-- **Publication authority** — Apache-2.0 is selected; maintainer publication
-  authorization is required before public exposure (G1).
 - **Per-repo import-gate governance** — this **Engine** repo has delivered its governance,
   secret-pattern scan, and SBOM gates, but its composite import-gate lane remains partial while
   G5 is open; each sibling repo (Studio, KS) carries its **own** equivalent governance in its own
@@ -296,9 +281,9 @@ git push origin vX.Y.Z
 
 The accepted v5 Engine source contains an earlier **candidate** descriptor.
 Use the [November 14 successor results](docs/handover-evidence/v5-dependency-acceptance-2026-11-14.md)
-for the selected Engine/Studio/KS commits and candidate P; later Release notes
-must also name results R. That record describes execution and justified reuse;
-later independent approval is recorded separately. Compare the selected identities
+for the selected Engine, Studio and Knowledge Server commits. The published
+Release notes also identify the results commit, which records execution and justified reuse.
+The Release notes record the later independent review. Compare the selected identities
 with the tested run SHAs.
 See the [release-pairing guide](docs/suite-release-pairing.md) and
 [v5 release sequence](docs/v5-release-readiness.md). Technical acceptance does

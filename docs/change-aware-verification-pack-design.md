@@ -217,14 +217,12 @@ runtime distinctions. Before those three slices build, a narrow design amendment
 3. revise the V-ACT declaration ids/selectors accordingly; and
 4. keep A11y-01's spoken-announcement observation manual and separately representable without making
    it part of a required release profile. Under the revised coordinated policy proposed in
-   [Studio PR #299](https://github.com/santosh-sh/EdgeForgeStudio/pull/299), A11y-01 alone no longer
-   blocks source publication, internal baselines or tags, public releases, or promoted demos after
-   both repository amendments receive independent review and merge. It remains a Studio-owned
-   [open known limitation](https://github.com/santosh-sh/EdgeForgeStudio/issues/302), and all four
-   native observations remain required for A11y-01 completion. The issue is recorded and
-   publication-ready, but Studio is currently private. Any otherwise authorized public release or
-   promoted demo while it remains private needs an audience-accessible known-limitation notice with
-   impact and reproduction summary; #302 becomes a public contribution link only when accessible.
+   private Studio PR #299, A11y-01 alone no longer blocks source publication, internal baselines
+   or tags, public releases, or promoted demos after both repository amendments receive independent
+   review and merge. It remains a Studio-owned known limitation.
+   Report observations in [Studio #11](https://github.com/edgeforge-suite/EdgeForgeStudio/issues/11) (original record: private Studio issue #302).
+   All four native observations remain required for completion. Authorized public releases and
+   promoted demos must carry a notice describing the impact and how to reproduce it.
    This disclosure does not require completing A11y-01 before release.
 
 The registry, selection, evidence, replay, and Engine #280 reuse mechanics remain approved. **Do not
@@ -716,7 +714,7 @@ Studio `implementation-design.md` §4.2, item by item — with the two precision
 |---|---|---|
 | 1. PR-01…23 merged; pre-flip rollout-state CI green | **historical closed declarative ops** — `merge-ancestry` (each PR's merge commit is an ancestor of the PR-24 flip SHA) **+** `required-check-conclusion` at that pin. **NOT** "is the checks API green now." The post-flip profile does not recreate retired runtime states. | §3.5 ops |
 | 2. Default-on round-trip + parity + security suites green; retired rollout settings cannot restore the legacy UI | **register existing** Studio L0 suites as separately addressable outcomes. The §0.9 amendment binds the exact current node ids and the retired-setting-invariance coverage shipped by PR #280. | `pytest-outcome` selectors, one registry entry per current outcome |
-| 3. PR-24a a11y checklist + recorded walkthrough; A11y-01 spoken announcements remain an open known limitation but are not a release/baseline/publication blocker after coordinated activation | **separate future manual-attest, outside required release profiles** — human judgment; one desktop success case failed and three cases remain unrun, so this item is non-pass and cannot support a verified-speech claim | attestation + walkthrough + [recorded Studio issue](https://github.com/santosh-sh/EdgeForgeStudio/issues/302) |
+| 3. PR-24a a11y checklist + recorded walkthrough; A11y-01 spoken announcements remain an open known limitation but are not a release/baseline/publication blocker after coordinated activation | **separate future manual-attest, outside required release profiles** — human judgment; one desktop success case failed and three cases remain unrun, so this item is non-pass and cannot support a verified-speech claim | attestation + walkthrough + [Studio #11](https://github.com/edgeforge-suite/EdgeForgeStudio/issues/11) (original record: private Studio issue #302) |
 | 4. Manual E2E: sample → refreshed UX → export → `mvn package` | **split, honestly.** The scripted leg proves the **author→generate→export→compile _backend/functional_ flow via FastAPI `TestClient`** (the machinery `_shared.py`/L4/L1 already provide) — it does **NOT** prove "driven through the refreshed UX" (TestClient renders no browser). The rendered-UX proof is items 3 + 6. | replacement default-on scenario (**built in the Studio slice VS1, §12 — not V3**) + manual-attest for the visual half |
 | 5. Old-project fixture loads/exports identically under the shipped UI | **register existing** legacy-compat and retired-setting-invariance tests selected by the §0.9 amendment | `pytest-outcome` selectors |
 | 6. Maintainer demo sign-off | **manual-attest** — irreducible | attestation |

@@ -94,7 +94,7 @@ New findings require triage; they do not automatically inherit this disposition.
 |---|---|
 | Engine #335 | [Closeout decision record](handover-evidence/engine-m2-closeout-decisions.md) and [identity mapping](handover-evidence/engine-m2-dispositions.json): 622 October 20 image records / 22,740 observations, 2,186 historical records / 64,720 observations / 3,990 copies, dated Maven/vendor mappings, Jackson conflict, OS/build/runtime/native/feed gaps. Counts are not unique exploitable-vulnerability counts. |
 | Engine #336 | [Clean-plugin overlay](handover-evidence/clean-plugin-plexus-2026-10-24/README.md) proves four new builders and clean-plugin-owned 4.0.3, not a rebuild of thirty historical images. [Python correction](handover-evidence/python-audit-correction-2026-10-25.json) records the fresh 76-package audit. Neither clears other image findings. |
-| Studio #318/#319 | [#318](https://github.com/santosh-sh/EdgeForgeStudio/pull/318) and [#319](https://github.com/santosh-sh/EdgeForgeStudio/pull/319) retain Studio-owned image/pip-private/OS/native/JDK/stage findings and coverage limits. Preserve their actual evidence identities; final selected-pair image proof remains required. These archive links are not a claim of public access or current acceptance. |
+| Studio #318/#319 | Private Studio PRs #318 and #319 retain Studio-owned image/pip-private/OS/native/JDK/stage findings and coverage limits. Preserve their actual evidence identities; final selected-pair image proof remains required. These archive references are not a claim of public access or current acceptance. |
 
 Keep historical OPEN statuses, source disagreements and physical-copy scope.
 “No fix,” severity, build-only scope and scanner silence are not non-applicability
@@ -111,8 +111,8 @@ missing necessary release decision. Disclosure never repairs such a blocker.
 A11y-01 stays **open and Studio-owned**: one failed native save observation and
 three untested cases; all four exact-spoken-outcome native observations are still
 required for closeout. Carry an audience-accessible notice, including impact and
-reproduction summary, while [Studio issue #302](https://github.com/santosh-sh/EdgeForgeStudio/issues/302)
-is private. It is not a universal tag/publication/demo blocker and is not passed.
+reproduction summary. Record native observations in [Studio #11](https://github.com/edgeforge-suite/EdgeForgeStudio/issues/11) (original record:
+private Studio issue #302). A11y-01 is not a universal tag/publication/demo blocker and is not passed.
 Gateway method/path exposure approval and adopter-owned business/object/tenant/row
 authorization remain mandatory supported-deployment boundaries.
 

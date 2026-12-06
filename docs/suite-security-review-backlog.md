@@ -10,7 +10,7 @@
 > remained open on this date. See §2 below for the full control list and
 > [the durable smoke evidence](test-results/studio-shared-mode-security-baseline-2026-08-21.md).
 > **Current update (2026-09-24):** the standalone KS ingest notice under P1-8
-> shipped in [KS #39](https://github.com/santosh-sh/EdgeForgeKnowledgeServer/pull/39).
+> shipped in private KS PR #39.
 > **Audit pins (historical — the SHAs the findings were measured against):** Engine `43fdc68` ·
 > Studio `2d23c33` · KS `fb3a5e9`. **Remediation state is tracked separately** in
 > `docs/tracker/suite-tracker.json` (`meta.snapshots`), which moves as fixes land — do not read these
@@ -27,7 +27,7 @@
 ## Engine Nested-Input Confinement Follow-Up
 
 **OPEN, Engine owner; documentation/ownership only (2026-10-03).**
-Studio [#309 retained review observation](https://github.com/santosh-sh/EdgeForgeStudio/pull/309#issuecomment-5973217351),
+The review observation in private Studio PR #309 (comment 5973217351),
 draft head `01ef8600deb378f7ba7fe8da115921888a2cd5be`, retains frozen Engine
 `5793cb2` accepting a nested local-spec symlink. Retained sibling evidence:
 `docs/handover-evidence/studio-adversarial-handoff.md` and its JSON companion.
@@ -296,7 +296,7 @@ independent tests and rollback boundaries. P0-3 is independent and may land in p
   so P1-6 stayed pending at that checkpoint.
 - **Current bounded delivery (2026-10-06):** Studio #309 delivered adversarial
   caller defenses and actual Engine/KS proof, including the independently found
-  regeneration preflight gap. Its [evidence](https://github.com/santosh-sh/EdgeForgeStudio/blob/e17eeaa317fb23147ff27dba553e7ee9c7ed867f/docs/handover-evidence/studio-adversarial-handoff.md)
+  regeneration preflight gap. Its [evidence](https://github.com/edgeforge-suite/EdgeForgeStudio/blob/1c19275d2960640105ca28f9a7e17e247833cc61/docs/handover-evidence/studio-adversarial-handoff.md)
   records original and repaired proof separately, optional live-case boundaries
   and Engine/host-filesystem limitations. The old claim that no access attempts
   are tested is no longer current. Reuse the suite; do not reimplement #309.
@@ -332,7 +332,7 @@ independent tests and rollback boundaries. P0-3 is independent and may land in p
   sanitize uploaded or pasted content...") to `base.html`, `knowledge_workspace.html`, and
   `step2_upstream.html`.
 - **Studio regression proof:** `tests/test_audit_persistence.py` asserts the exact notice text.
-- **KS remediation shipped:** [KS #39](https://github.com/santosh-sh/EdgeForgeKnowledgeServer/pull/39)
+- **KS remediation shipped:** private KS PR #39
   added the standalone `ingest_document` point-of-use notice to MCP tool metadata and operator
   guidance, with in-process and real-stdio `tools/list` regressions. It did not add sanitization or
   change ingest behavior. The historical no-notice observation above remains dated to the audit pins.
@@ -550,11 +550,10 @@ dependencies below remain; tracker rank is not permission to expand release scop
    The standalone KS ingest notice for P1-8 shipped in KS #39. Keep A11y-01 open:
    the Studio #299 and Engine #313 amendments are merged and the revised policy is active.
    A11y-01 alone does not block source publication, internal baselines or tags,
-   public releases, or promoted demos; it remains the Studio-owned
-   [open known limitation](https://github.com/santosh-sh/EdgeForgeStudio/issues/302), and all four
-   native cases remain required for completion. While Studio is private, any otherwise authorized
-   public release or promoted demo needs an audience-accessible notice of the limitation's impact
-   and reproduction; disclosure does not require A11y-01 completion. This exception does not alter
+   public releases, or promoted demos; it remains a Studio-owned known limitation.
+   Report observations in [Studio #11](https://github.com/edgeforge-suite/EdgeForgeStudio/issues/11) (original record: private Studio issue #302).
+   All four native cases remain required for completion. Authorized public releases and promoted
+   demos need an audience-accessible notice of the impact and reproduction steps. Disclosure does not require A11y-01 completion. This exception does not alter
    any other release, security, correctness, or acceptance gate. Treat generated-app security posture
    Slices 1–4 and the
    passthrough reader-first closure as complete:

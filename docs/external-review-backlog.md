@@ -119,7 +119,7 @@ No separate private-tag milestone is introduced by this plan.
 
 ### M2 follow-ups from #325
 
-Carry the [independent review's nonblocking follow-ups](https://github.com/santosh-sh/EdgeForge/pull/325#issuecomment-6008668712)
+Carry the independent review’s nonblocking follow-ups (private Engine PR #325, comment 6008668712)
 into the existing Engine proof/disposition work; do not reopen the merged bundle:
 
 **Current bounded work:** the assessment landed through #332; its October 17
@@ -325,7 +325,7 @@ Bounded source inspection on 2026-10-08 covered `_operation_category`, the
 controller's operation dispatch and `_render_service`'s CRUD/non-CRUD dispatch
 in [`java_emitter.py`](../appbuilder/generation/java_emitter.py), rather than a
 repository-wide emitter redesign. The historical inspection is supplemented by
-the [2026-10-10 independent review](https://github.com/santosh-sh/EdgeForge/pull/327#issuecomment-6094505457)
+the 2026-10-10 independent review (private Engine PR #327, comment 6094505457)
 at `924bdae56483beb0b13dc29b39d4bacac702f720`; its adjacent findings below are
 pre-existing on base `64f51d0bac92b4c70f26c8f5f067888717df7b14`, not introduced
 by XR-1. The computed-read TODO/first-record fallback
@@ -436,7 +436,7 @@ necessary sanitized evidence, not private raw logs/source archives. No separate
 renaming project or repeated audit campaign is required. In particular, Studio
 #310's decision/delta projection used a task-local `build_evidence.py` and retained
 raw inputs: its committed summaries alone do not provide exact replay. The
-[source record](https://github.com/santosh-sh/EdgeForgeStudio/blob/e17eeaa317fb23147ff27dba553e7ee9c7ed867f/docs/handover-evidence/studio-image-refresh-2026-10-04.md)
+[source record](https://github.com/edgeforge-suite/EdgeForgeStudio/blob/1c19275d2960640105ca28f9a7e17e247833cc61/docs/handover-evidence/studio-image-refresh-2026-10-04.md)
 states that availability boundary. Publication guidance must preserve it and make
 the necessary sanitized reproduction material available or state what cannot be
 re-derived; do not call the projection reproducible from a clean clone alone.

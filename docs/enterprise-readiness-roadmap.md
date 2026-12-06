@@ -251,18 +251,13 @@ VoiceOver announced button guidance but not the save outcome; the other three re
 desktop/narrow success/failure observations were not run.
 
 The revised coordinated policy recorded in
-[Studio PR #299](https://github.com/santosh-sh/EdgeForgeStudio/pull/299) and
-[Engine PR #313](https://github.com/santosh-sh/EdgeForge/pull/313) is active
+private Studio PR #299 and private Engine PR #313 is active
 after both amendments merged. A11y-01 alone no longer blocks source
 publication, internal baselines or tags, public releases, or promoted demos.
-It remains a Studio-owned
-[open known limitation](https://github.com/santosh-sh/EdgeForgeStudio/issues/302), and all
-four native observations must pass before A11y-01 can be closed or spoken save outcomes can
-be described as verified. Studio issue #302 records the impact and reproduction and is
-publication-ready, but Studio is currently private. Any otherwise authorized public release
-or promoted demo while Studio remains private must carry an audience-accessible notice of
-this known limitation, including its impact and reproduction summary. Link #302 as a public
-contribution path only once it is publicly accessible. Disclosure does not require A11y-01
+Track this open limitation in [Studio #11](https://github.com/edgeforge-suite/EdgeForgeStudio/issues/11) (original record: private Studio issue #302).
+All four native observations must pass before A11y-01 can be closed or spoken save outcomes
+can be described as verified. Authorized public releases and promoted demos must carry an
+audience-accessible notice of the impact and reproduction steps. Disclosure does not require A11y-01
 completion. This narrow exception is not a pass, waiver, accessibility certification,
 release authorization, or exception to any other acceptance gate.
 

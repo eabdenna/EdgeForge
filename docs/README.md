@@ -11,6 +11,8 @@ This is the navigation index for the Engine repo docs. Prefer the links below
 over older planning notes; archived documents are preserved under
 [`archive/`](archive/README.md) and are explicitly non-authoritative.
 
+Some pre-v5 reviews and run records cite private development history; those links don't open for public readers. Use the [Suite roadmap](https://github.com/edgeforge-suite/EdgeForge/blob/main/docs/enterprise-readiness-roadmap.md) for current direction and this repository's [Issues](https://github.com/edgeforge-suite/EdgeForge/issues) page to find or claim work.
+
 ## Start Here
 
 - **Try Engine:** the [quickstart](quickstart.md) uses a single Engine checkout

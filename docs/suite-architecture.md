@@ -64,8 +64,8 @@ run them from their output directories with no Suite runtime dependency.
 - **Manifest-driven.** Generation reads an explicit, reviewed manifest
   (`manifest-v2`, `schema_version: "2.0"`) — not guesses from arbitrary files.
   New concepts are **additive optional extensions only**.
-- **Deterministic output.** The same manifest produces the same app
-  (byte-identical regeneration). No silent inference, no auto-apply.
+- **Deterministic output.** For byte-identical fresh output, use the same reviewed input package, Engine
+  version and explicit `--generation-run-id`. By default the Engine stamps the current UTC time. No silent inference, no auto-apply.
 - **Mode semantics.** Where a feature carries a `mode`: `metadata_only` =
   accepted and recorded but emits **zero generated artifacts**; `active` =
   Engine must **generate the declared behavior or fail fast** — never a silent
@@ -197,7 +197,7 @@ Summarized here; [`CONTRIBUTING.md`](../CONTRIBUTING.md) is the source of truth.
   own `README.md` and `Dockerfile`.
 - **Canonical model, never API-to-entity.** Map external contracts into the
   canonical internal model; keep external adapters separate from core logic.
-- **Deterministic Engine output.** Same manifest → same app. No generic AI
+- **Deterministic Engine output.** The reviewed package, Engine version and run ID determine the generated files. No generic AI
   inference, no silent auto-apply, no name inference; `active`/explicit mappings
   generate a supported artifact **or fail fast**.
 - **Manifest is additive-only after the completed coordinated cut.** V2-E makes Engine

@@ -21,11 +21,10 @@ their own.
 
 ## [5.0.0] — source preparation
 
-This section collects the v5 source changes. Successor selected-source execution
-and justified reuse are recorded in the
-[November 14 results](docs/handover-evidence/v5-dependency-acceptance-2026-11-14.md).
-Later independent approval is recorded separately, as are tag creation and publication. No public release date is assigned
-by this section; consult verified tags and Release records for publication status.
+The [Engine v5.0.0 Release](https://github.com/edgeforge-suite/EdgeForge/releases/tag/v5.0.0) was published on
+23 November 2026 (US Central). The [November 14 results](docs/handover-evidence/v5-dependency-acceptance-2026-11-14.md)
+describe execution and reused evidence. The Release records the later independent review.
+The entries below describe work leading up to publication.
 
 - Set the Engine package/runtime version to 5.0.0 in the completed private
   `edgeforge-suite/EdgeForge` import. Align constrained local setup and the later

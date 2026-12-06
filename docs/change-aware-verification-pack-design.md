@@ -222,7 +222,7 @@ runtime distinctions. Before those three slices build, a narrow design amendment
    review and merge. It remains a Studio-owned known limitation.
    Report observations in [Studio #11](https://github.com/edgeforge-suite/EdgeForgeStudio/issues/11) (original record: private Studio issue #302).
    All four native observations remain required for completion. Authorized public releases and
-   promoted demos must carry a notice describing the impact and how to reproduce it.
+   promoted demos must carry an audience-accessible notice of the impact and reproduction steps.
    This disclosure does not require completing A11y-01 before release.
 
 The registry, selection, evidence, replay, and Engine #280 reuse mechanics remain approved. **Do not
